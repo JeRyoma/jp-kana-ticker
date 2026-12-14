@@ -3,709 +3,709 @@
   <channel>
     <title>일본어 놀이터 · 그림 단어에서 생활 문장까지 / 단어만</title>
     <link>https://jeryoma.github.io/jp-kana-ticker/</link>
-    <description>36일차 · 🏞 소풍 가는 날 + 다양한 생활 표현 | 단어 100개, 문장 55개 | 평일마다 변경</description>
+    <description>37일차 · 🏃 운동회 + 다양한 생활 표현 | 단어 100개, 문장 55개 | 평일마다 변경</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 22:17:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 22:17:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <item>
-      <title>🏪 コンビニ (콤비니) · 편의점</title>
+      <title>🌲 もり (모리) · 숲</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-1</link>
-      <guid isPermaLink="false">jpplay:v5:36:1:コンビニ</guid>
-      <description>コンビニ / 콤비니 / 편의점</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:59 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:1:もり</guid>
+      <description>もり / 모리 / 숲</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>🏖️ すな (스나) · 모래</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-2</link>
+      <guid isPermaLink="false">jpplay:v5:37:2:すな</guid>
+      <description>すな / 스나 / 모래</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:58 +0000</pubDate>
     </item>
     <item>
       <title>🚍 バスターミナル (바스타-미나루) · 버스터미널</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-2</link>
-      <guid isPermaLink="false">jpplay:v5:36:2:バスターミナル</guid>
-      <description>バスターミナル / 바스타-미나루 / 버스터미널</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>🌞 そと (소토) · 밖</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-4</link>
-      <guid isPermaLink="false">jpplay:v5:36:4:そと</guid>
-      <description>そと / 소토 / 밖</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:57 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:4:バスターミナル</guid>
+      <description>バスターミナル / 바스타-미나루 / 버스터미널</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:57 +0000</pubDate>
     </item>
     <item>
-      <title>🐟 すいぞくかん (스이조쿠칸) · 수족관</title>
+      <title>🏨 ホテル (호테루) · 호텔</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-5</link>
-      <guid isPermaLink="false">jpplay:v5:36:5:すいぞくかん</guid>
-      <description>すいぞくかん / 스이조쿠칸 / 수족관</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:56 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:5:ホテル</guid>
+      <description>ホテル / 호테루 / 호텔</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:56 +0000</pubDate>
     </item>
     <item>
-      <title>🐦 とぶ (토부) · 뛰다·날다</title>
+      <title>🍈 メロン (메론) · 멜론</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-7</link>
-      <guid isPermaLink="false">jpplay:v5:36:7:とぶ</guid>
-      <description>とぶ / 토부 / 뛰다·날다</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:55 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:7:メロン</guid>
+      <description>メロン / 메론 / 멜론</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:55 +0000</pubDate>
     </item>
     <item>
-      <title>🏸 バドミントン (바도민톤) · 배드민턴</title>
+      <title>😢 まけ (마케) · 패배</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-8</link>
-      <guid isPermaLink="false">jpplay:v5:36:8:バドミントン</guid>
-      <description>バドミントン / 바도민톤 / 배드민턴</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:54 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:8:まけ</guid>
+      <description>まけ / 마케 / 패배</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:54 +0000</pubDate>
     </item>
     <item>
-      <title>🛝 ぶらんこ (부랑코) · 그네</title>
+      <title>🛏️ ベッド (벳도) · 침대</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-10</link>
-      <guid isPermaLink="false">jpplay:v5:36:10:ぶらんこ</guid>
-      <description>ぶらんこ / 부랑코 / 그네</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:53 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:10:ベッド</guid>
+      <description>ベッド / 벳도 / 침대</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:53 +0000</pubDate>
     </item>
     <item>
-      <title>🧩 プラモデル (푸라모데루) · 조립 모형</title>
+      <title>👥 チーム (치-무) · 팀</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-11</link>
-      <guid isPermaLink="false">jpplay:v5:36:11:プラモデル</guid>
-      <description>プラモデル / 푸라모데루 / 조립 모형</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:52 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:11:チーム</guid>
+      <description>チーム / 치-무 / 팀</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:52 +0000</pubDate>
     </item>
     <item>
-      <title>🍎 くだもの (쿠다모노) · 과일</title>
+      <title>🏋️ トレーニング (토레-닝구) · 트레이닝</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-13</link>
-      <guid isPermaLink="false">jpplay:v5:36:13:くだもの</guid>
-      <description>くだもの / 쿠다모노 / 과일</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:51 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:13:トレーニング</guid>
+      <description>トレーニング / 토레-닝구 / 트레이닝</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:51 +0000</pubDate>
     </item>
     <item>
-      <title>🏠 うち (우치) · 집</title>
+      <title>📚 としょかん (토쇼칸) · 도서관</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-14</link>
-      <guid isPermaLink="false">jpplay:v5:36:14:うち</guid>
-      <description>うち / 우치 / 집</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:50 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:14:としょかん</guid>
+      <description>としょかん / 토쇼칸 / 도서관</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:50 +0000</pubDate>
     </item>
     <item>
-      <title>🚉 えき (에키) · 역</title>
+      <title>🍬 キャンディー (캰디-) · 사탕</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-16</link>
-      <guid isPermaLink="false">jpplay:v5:36:16:えき</guid>
-      <description>えき / 에키 / 역</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:49 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:16:キャンディー</guid>
+      <description>キャンディー / 캰디- / 사탕</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:49 +0000</pubDate>
     </item>
     <item>
-      <title>🫧 スライム (스라이무) · 슬라임</title>
+      <title>🏪 みせ (미세) · 가게</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-17</link>
-      <guid isPermaLink="false">jpplay:v5:36:17:スライム</guid>
-      <description>スライム / 스라이무 / 슬라임</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:48 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:17:みせ</guid>
+      <description>みせ / 미세 / 가게</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:48 +0000</pubDate>
     </item>
     <item>
-      <title>☝️ ゆび (유비) · 손가락</title>
+      <title>🧇 ワッフル (왓후루) · 와플</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-19</link>
-      <guid isPermaLink="false">jpplay:v5:36:19:ゆび</guid>
-      <description>ゆび / 유비 / 손가락</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:47 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:19:ワッフル</guid>
+      <description>ワッフル / 왓후루 / 와플</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:47 +0000</pubDate>
     </item>
     <item>
-      <title>🐝 はち (하치) · 벌</title>
+      <title>🛏️ へや (헤야) · 방</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-20</link>
-      <guid isPermaLink="false">jpplay:v5:36:20:はち</guid>
-      <description>はち / 하치 / 벌</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>📊 スコア (스코아) · 점수</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-22</link>
-      <guid isPermaLink="false">jpplay:v5:36:22:スコア</guid>
-      <description>スコア / 스코아 / 점수</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>🥅 ゴール (고-루) · 골</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-23</link>
-      <guid isPermaLink="false">jpplay:v5:36:23:ゴール</guid>
-      <description>ゴール / 고-루 / 골</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>🎬 えいがかん (에-가칸) · 영화관</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-25</link>
-      <guid isPermaLink="false">jpplay:v5:36:25:えいがかん</guid>
-      <description>えいがかん / 에-가칸 / 영화관</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>👪 かぞく (카조쿠) · 가족</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-26</link>
-      <guid isPermaLink="false">jpplay:v5:36:26:かぞく</guid>
-      <description>かぞく / 카조쿠 / 가족</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>🧸 おもちゃ (오모차) · 장난감</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-28</link>
-      <guid isPermaLink="false">jpplay:v5:36:28:おもちゃ</guid>
-      <description>おもちゃ / 오모차 / 장난감</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>🍮 ムース (무-스) · 무스 디저트</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-29</link>
-      <guid isPermaLink="false">jpplay:v5:36:29:ムース</guid>
-      <description>ムース / 무-스 / 무스 디저트</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>🛋️ クッション (쿳숀) · 쿠션</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-31</link>
-      <guid isPermaLink="false">jpplay:v5:36:31:クッション</guid>
-      <description>クッション / 쿳숀 / 쿠션</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>📖 じしょ (지쇼) · 사전</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-32</link>
-      <guid isPermaLink="false">jpplay:v5:36:32:じしょ</guid>
-      <description>じしょ / 지쇼 / 사전</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:38 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:20:へや</guid>
+      <description>へや / 헤야 / 방</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:46 +0000</pubDate>
     </item>
     <item>
       <title>🏛️ はくぶつかん (하쿠부츠칸) · 박물관</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-34</link>
-      <guid isPermaLink="false">jpplay:v5:36:34:はくぶつかん</guid>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-22</link>
+      <guid isPermaLink="false">jpplay:v5:37:22:はくぶつかん</guid>
       <description>はくぶつかん / 하쿠부츠칸 / 박물관</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:37 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 22:16:45 +0000</pubDate>
     </item>
     <item>
-      <title>🏊 プール (푸-루) · 수영장</title>
+      <title>🐝 はち (하치) · 벌</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-23</link>
+      <guid isPermaLink="false">jpplay:v5:37:23:はち</guid>
+      <description>はち / 하치 / 벌</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>🏃 ジョギング (죠깅구) · 조깅</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-25</link>
+      <guid isPermaLink="false">jpplay:v5:37:25:ジョギング</guid>
+      <description>ジョギング / 죠깅구 / 조깅</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>👁️ ひとみ (히토미) · 눈동자</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-26</link>
+      <guid isPermaLink="false">jpplay:v5:37:26:ひとみ</guid>
+      <description>ひとみ / 히토미 / 눈동자</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>🛒 スーパー (스-파-) · 슈퍼마켓</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-28</link>
+      <guid isPermaLink="false">jpplay:v5:37:28:スーパー</guid>
+      <description>スーパー / 스-파- / 슈퍼마켓</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>🐬 いるか (이루카) · 돌고래</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-29</link>
+      <guid isPermaLink="false">jpplay:v5:37:29:いるか</guid>
+      <description>いるか / 이루카 / 돌고래</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>🪲 カブトムシ (카부토무시) · 장수풍뎅이</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-31</link>
+      <guid isPermaLink="false">jpplay:v5:37:31:カブトムシ</guid>
+      <description>カブトムシ / 카부토무시 / 장수풍뎅이</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>🏊 およぐ (오요구) · 수영하다</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-32</link>
+      <guid isPermaLink="false">jpplay:v5:37:32:およぐ</guid>
+      <description>およぐ / 오요구 / 수영하다</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>🚉 えきまえ (에키마에) · 역 앞</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-34</link>
+      <guid isPermaLink="false">jpplay:v5:37:34:えきまえ</guid>
+      <description>えきまえ / 에키마에 / 역 앞</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>🍬 あめ (아메) · 사탕</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-35</link>
-      <guid isPermaLink="false">jpplay:v5:36:35:プール</guid>
-      <description>プール / 푸-루 / 수영장</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:36 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:35:あめ</guid>
+      <description>あめ / 아메 / 사탕</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:36 +0000</pubDate>
     </item>
     <item>
       <title>🪟 まど (마도) · 창문</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-37</link>
-      <guid isPermaLink="false">jpplay:v5:36:37:まど</guid>
+      <guid isPermaLink="false">jpplay:v5:37:37:まど</guid>
       <description>まど / 마도 / 창문</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:35 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 22:16:35 +0000</pubDate>
     </item>
     <item>
-      <title>🎾 テニス (테니스) · 테니스</title>
+      <title>🏃 ランニング (란닝구) · 러닝</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-38</link>
-      <guid isPermaLink="false">jpplay:v5:36:38:テニス</guid>
-      <description>テニス / 테니스 / 테니스</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:34 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:38:ランニング</guid>
+      <description>ランニング / 란닝구 / 러닝</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:34 +0000</pubDate>
     </item>
     <item>
-      <title>🥶 さむい (사무이) · 춥다</title>
+      <title>🍪 クッキー (쿳키-) · 쿠키</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-40</link>
-      <guid isPermaLink="false">jpplay:v5:36:40:さむい</guid>
-      <description>さむい / 사무이 / 춥다</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:33 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:40:クッキー</guid>
+      <description>クッキー / 쿳키- / 쿠키</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:33 +0000</pubDate>
     </item>
     <item>
-      <title>🥱 ねむい (네무이) · 졸리다</title>
+      <title>🌸 かおり (카오리) · 향기</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-41</link>
-      <guid isPermaLink="false">jpplay:v5:36:41:ねむい</guid>
-      <description>ねむい / 네무이 / 졸리다</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:32 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:41:かおり</guid>
+      <description>かおり / 카오리 / 향기</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:32 +0000</pubDate>
     </item>
     <item>
-      <title>👴 おじいさん (오지-상) · 할아버지</title>
+      <title>✈️ ひこうき (히코-키) · 비행기</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-43</link>
-      <guid isPermaLink="false">jpplay:v5:36:43:おじいさん</guid>
-      <description>おじいさん / 오지-상 / 할아버지</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:31 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:43:ひこうき</guid>
+      <description>ひこうき / 히코-키 / 비행기</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:31 +0000</pubDate>
     </item>
     <item>
-      <title>☕ カフェ (카페) · 카페</title>
+      <title>🩶 グレー (구레-) · 회색</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-44</link>
-      <guid isPermaLink="false">jpplay:v5:36:44:カフェ</guid>
-      <description>カフェ / 카페 / 카페</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>🛍️ ショッピングモール (숏핑구모-루) · 쇼핑몰</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-46</link>
-      <guid isPermaLink="false">jpplay:v5:36:46:ショッピングモール</guid>
-      <description>ショッピングモール / 숏핑구모-루 / 쇼핑몰</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>🏞️ ひろば (히로바) · 광장</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-47</link>
-      <guid isPermaLink="false">jpplay:v5:36:47:ひろば</guid>
-      <description>ひろば / 히로바 / 광장</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>😋 おいしい (오이시-) · 맛있다</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-49</link>
-      <guid isPermaLink="false">jpplay:v5:36:49:おいしい</guid>
-      <description>おいしい / 오이시- / 맛있다</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>🏃 ジョギング (죠깅구) · 조깅</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-50</link>
-      <guid isPermaLink="false">jpplay:v5:36:50:ジョギング</guid>
-      <description>ジョギング / 죠깅구 / 조깅</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>❄️ ゆき (유키) · 눈</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-52</link>
-      <guid isPermaLink="false">jpplay:v5:36:52:ゆき</guid>
-      <description>ゆき / 유키 / 눈</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>🍑 プラム (푸라무) · 자두</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-53</link>
-      <guid isPermaLink="false">jpplay:v5:36:53:プラム</guid>
-      <description>プラム / 푸라무 / 자두</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>🌟 チャンス (찬스) · 기회</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-55</link>
-      <guid isPermaLink="false">jpplay:v5:36:55:チャンス</guid>
-      <description>チャンス / 찬스 / 기회</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>🚉 ターミナル (타-미나루) · 터미널</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-56</link>
-      <guid isPermaLink="false">jpplay:v5:36:56:ターミナル</guid>
-      <description>ターミナル / 타-미나루 / 터미널</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>🚶 あるく (아루쿠) · 걷다</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-58</link>
-      <guid isPermaLink="false">jpplay:v5:36:58:あるく</guid>
-      <description>あるく / 아루쿠 / 걷다</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>🏪 おみせ (오미세) · 가게</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-59</link>
-      <guid isPermaLink="false">jpplay:v5:36:59:おみせ</guid>
-      <description>おみせ / 오미세 / 가게</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>🍊 オレンジ (오렌지) · 오렌지</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-61</link>
-      <guid isPermaLink="false">jpplay:v5:36:61:オレンジ</guid>
-      <description>オレンジ / 오렌지 / 오렌지</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>🌺 カーネーション (카-네-숀) · 카네이션</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-62</link>
-      <guid isPermaLink="false">jpplay:v5:36:62:カーネーション</guid>
-      <description>カーネーション / 카-네-숀 / 카네이션</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>👜 かばん (카방) · 가방</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-64</link>
-      <guid isPermaLink="false">jpplay:v5:36:64:かばん</guid>
-      <description>かばん / 카방 / 가방</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>🪀 ヨーヨー (요-요-) · 요요</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-65</link>
-      <guid isPermaLink="false">jpplay:v5:36:65:ヨーヨー</guid>
-      <description>ヨーヨー / 요-요- / 요요</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>🏃 はしる (하시루) · 달리다</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-67</link>
-      <guid isPermaLink="false">jpplay:v5:36:67:はしる</guid>
-      <description>はしる / 하시루 / 달리다</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>🐳 くじら (쿠지라) · 고래</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-68</link>
-      <guid isPermaLink="false">jpplay:v5:36:68:くじら</guid>
-      <description>くじら / 쿠지라 / 고래</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>🛗 エレベーター (에레베-타-) · 엘리베이터</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-70</link>
-      <guid isPermaLink="false">jpplay:v5:36:70:エレベーター</guid>
-      <description>エレベーター / 에레베-타- / 엘리베이터</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>🔊 おと (오토) · 소리</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-71</link>
-      <guid isPermaLink="false">jpplay:v5:36:71:おと</guid>
-      <description>おと / 오토 / 소리</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>🁢 ドミノ (도미노) · 도미노</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-73</link>
-      <guid isPermaLink="false">jpplay:v5:36:73:ドミノ</guid>
-      <description>ドミノ / 도미노 / 도미노</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>🏘️ まち (마치) · 마을</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-74</link>
-      <guid isPermaLink="false">jpplay:v5:36:74:まち</guid>
-      <description>まち / 마치 / 마을</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>👩 おばさん (오바상) · 아주머니</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-76</link>
-      <guid isPermaLink="false">jpplay:v5:36:76:おばさん</guid>
-      <description>おばさん / 오바상 / 아주머니</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>🏐 バレーボール (바레-보-루) · 배구</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-77</link>
-      <guid isPermaLink="false">jpplay:v5:36:77:バレーボール</guid>
-      <description>バレーボール / 바레-보-루 / 배구</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>🏪 みせ (미세) · 가게</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-79</link>
-      <guid isPermaLink="false">jpplay:v5:36:79:みせ</guid>
-      <description>みせ / 미세 / 가게</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>🏬 デパート (데파-토) · 백화점</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-80</link>
-      <guid isPermaLink="false">jpplay:v5:36:80:デパート</guid>
-      <description>デパート / 데파-토 / 백화점</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>👨 パパ (파파) · 아빠</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-82</link>
-      <guid isPermaLink="false">jpplay:v5:36:82:パパ</guid>
-      <description>パパ / 파파 / 아빠</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>🦒 どうぶつえん (도-부츠엔) · 동물원</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-83</link>
-      <guid isPermaLink="false">jpplay:v5:36:83:どうぶつえん</guid>
-      <description>どうぶつえん / 도-부츠엔 / 동물원</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>👫 クラスメート (쿠라스메-토) · 반 친구</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-85</link>
-      <guid isPermaLink="false">jpplay:v5:36:85:クラスメート</guid>
-      <description>クラスメート / 쿠라스메-토 / 반 친구</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>👨 おとうさん (오토-상) · 아빠</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-86</link>
-      <guid isPermaLink="false">jpplay:v5:36:86:おとうさん</guid>
-      <description>おとうさん / 오토-상 / 아빠</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>🌳 こうえん (코-엔) · 공원</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-88</link>
-      <guid isPermaLink="false">jpplay:v5:36:88:こうえん</guid>
-      <description>こうえん / 코-엔 / 공원</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>🏟️ スタジアム (스타지아무) · 경기장</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-89</link>
-      <guid isPermaLink="false">jpplay:v5:36:89:スタジアム</guid>
-      <description>スタジアム / 스타지아무 / 경기장</description>
-      <pubDate>Thu, 10 Dec 2026 22:16:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>🎵 おんがく (옹가쿠) · 음악</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-91</link>
-      <guid isPermaLink="false">jpplay:v5:36:91:おんがく</guid>
-      <description>おんがく / 옹가쿠 / 음악</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>🧱 レゴ (레고) · 레고</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-92</link>
-      <guid isPermaLink="false">jpplay:v5:36:92:レゴ</guid>
-      <description>レゴ / 레고 / 레고</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>☕ ココア (코코아) · 코코아</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-94</link>
-      <guid isPermaLink="false">jpplay:v5:36:94:ココア</guid>
-      <description>ココア / 코코아 / 코코아</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:57 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:44:グレー</guid>
+      <description>グレー / 구레- / 회색</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:30 +0000</pubDate>
     </item>
     <item>
       <title>🍯 はちみつ (하치미츠) · 꿀</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-95</link>
-      <guid isPermaLink="false">jpplay:v5:36:95:はちみつ</guid>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-46</link>
+      <guid isPermaLink="false">jpplay:v5:37:46:はちみつ</guid>
       <description>はちみつ / 하치미츠 / 꿀</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:56 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 22:16:29 +0000</pubDate>
     </item>
     <item>
-      <title>🍽️ レストラン (레스토랑) · 레스토랑</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-97</link>
-      <guid isPermaLink="false">jpplay:v5:36:97:レストラン</guid>
-      <description>レストラン / 레스토랑 / 레스토랑</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:55 +0000</pubDate>
+      <title>🏃 はしる (하시루) · 달리다</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-47</link>
+      <guid isPermaLink="false">jpplay:v5:37:47:はしる</guid>
+      <description>はしる / 하시루 / 달리다</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:28 +0000</pubDate>
     </item>
     <item>
-      <title>🧘 きゅうけい (큐-케-) · 휴식</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-98</link>
-      <guid isPermaLink="false">jpplay:v5:36:98:きゅうけい</guid>
-      <description>きゅうけい / 큐-케- / 휴식</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:54 +0000</pubDate>
+      <title>🏟️ しあい (시아이) · 시합</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-49</link>
+      <guid isPermaLink="false">jpplay:v5:37:49:しあい</guid>
+      <description>しあい / 시아이 / 시합</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:27 +0000</pubDate>
     </item>
     <item>
-      <title>🍲 おかず (오카즈) · 반찬</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-100</link>
-      <guid isPermaLink="false">jpplay:v5:36:100:おかず</guid>
-      <description>おかず / 오카즈 / 반찬</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:53 +0000</pubDate>
+      <title>🐶 いぬ (이누) · 개</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-50</link>
+      <guid isPermaLink="false">jpplay:v5:37:50:いぬ</guid>
+      <description>いぬ / 이누 / 개</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:26 +0000</pubDate>
     </item>
     <item>
-      <title>🧑 おとな (오토나) · 어른</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-101</link>
-      <guid isPermaLink="false">jpplay:v5:36:101:おとな</guid>
-      <description>おとな / 오토나 / 어른</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:52 +0000</pubDate>
+      <title>🤸 ストレッチ (스토렛치) · 스트레칭</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-52</link>
+      <guid isPermaLink="false">jpplay:v5:37:52:ストレッチ</guid>
+      <description>ストレッチ / 스토렛치 / 스트레칭</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:25 +0000</pubDate>
     </item>
     <item>
-      <title>🎈 たのしみ (타노시미) · 기대·즐거움</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-103</link>
-      <guid isPermaLink="false">jpplay:v5:36:103:たのしみ</guid>
-      <description>たのしみ / 타노시미 / 기대·즐거움</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:51 +0000</pubDate>
+      <title>😊 にこにこ (니코니코) · 싱글벙글</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-53</link>
+      <guid isPermaLink="false">jpplay:v5:37:53:にこにこ</guid>
+      <description>にこにこ / 니코니코 / 싱글벙글</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:24 +0000</pubDate>
     </item>
     <item>
-      <title>🌙 よる (요루) · 밤</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-104</link>
-      <guid isPermaLink="false">jpplay:v5:36:104:よる</guid>
-      <description>よる / 요루 / 밤</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:50 +0000</pubDate>
+      <title>👩 おねえさん (오네-상) · 언니·누나</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-55</link>
+      <guid isPermaLink="false">jpplay:v5:37:55:おねえさん</guid>
+      <description>おねえさん / 오네-상 / 언니·누나</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:23 +0000</pubDate>
     </item>
     <item>
-      <title>🍊 かき (카키) · 감</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-106</link>
-      <guid isPermaLink="false">jpplay:v5:36:106:かき</guid>
-      <description>かき / 카키 / 감</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:49 +0000</pubDate>
+      <title>🍌 バナナ (바나나) · 바나나</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-56</link>
+      <guid isPermaLink="false">jpplay:v5:37:56:バナナ</guid>
+      <description>バナナ / 바나나 / 바나나</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:22 +0000</pubDate>
     </item>
     <item>
-      <title>🌹 バラ (바라) · 장미</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-107</link>
-      <guid isPermaLink="false">jpplay:v5:36:107:バラ</guid>
-      <description>バラ / 바라 / 장미</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:48 +0000</pubDate>
+      <title>🎶 うた (우타) · 노래</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-58</link>
+      <guid isPermaLink="false">jpplay:v5:37:58:うた</guid>
+      <description>うた / 우타 / 노래</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:21 +0000</pubDate>
     </item>
     <item>
-      <title>🚦 ふみきり (후미키리) · 건널목</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-109</link>
-      <guid isPermaLink="false">jpplay:v5:36:109:ふみきり</guid>
-      <description>ふみきり / 후미키리 / 건널목</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:47 +0000</pubDate>
+      <title>⚫ ブラック (부랏쿠) · 검은색</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-59</link>
+      <guid isPermaLink="false">jpplay:v5:37:59:ブラック</guid>
+      <description>ブラック / 부랏쿠 / 검은색</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:20 +0000</pubDate>
     </item>
     <item>
-      <title>🚉 えきまえ (에키마에) · 역 앞</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-110</link>
-      <guid isPermaLink="false">jpplay:v5:36:110:えきまえ</guid>
-      <description>えきまえ / 에키마에 / 역 앞</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:46 +0000</pubDate>
+      <title>📊 スコア (스코아) · 점수</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-61</link>
+      <guid isPermaLink="false">jpplay:v5:37:61:スコア</guid>
+      <description>スコア / 스코아 / 점수</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:19 +0000</pubDate>
     </item>
     <item>
-      <title>👅 あじ (아지) · 맛</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-112</link>
-      <guid isPermaLink="false">jpplay:v5:36:112:あじ</guid>
-      <description>あじ / 아지 / 맛</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:45 +0000</pubDate>
+      <title>🏐 バレーボール (바레-보-루) · 배구</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-62</link>
+      <guid isPermaLink="false">jpplay:v5:37:62:バレーボール</guid>
+      <description>バレーボール / 바레-보-루 / 배구</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:18 +0000</pubDate>
     </item>
     <item>
-      <title>😄 うれしい (우레시-) · 기쁘다</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-113</link>
-      <guid isPermaLink="false">jpplay:v5:36:113:うれしい</guid>
-      <description>うれしい / 우레시- / 기쁘다</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:44 +0000</pubDate>
+      <title>🐦 とぶ (토부) · 뛰다·날다</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-64</link>
+      <guid isPermaLink="false">jpplay:v5:37:64:とぶ</guid>
+      <description>とぶ / 토부 / 뛰다·날다</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:17 +0000</pubDate>
     </item>
     <item>
-      <title>🍦 アイス (아이스) · 아이스크림</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-115</link>
-      <guid isPermaLink="false">jpplay:v5:36:115:アイス</guid>
-      <description>アイス / 아이스 / 아이스크림</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:43 +0000</pubDate>
+      <title>🐞 てんとうむし (텐토-무시) · 무당벌레</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-65</link>
+      <guid isPermaLink="false">jpplay:v5:37:65:てんとうむし</guid>
+      <description>てんとうむし / 텐토-무시 / 무당벌레</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:16 +0000</pubDate>
     </item>
     <item>
-      <title>🧂 しお (시오) · 소금</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-116</link>
-      <guid isPermaLink="false">jpplay:v5:36:116:しお</guid>
-      <description>しお / 시오 / 소금</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:42 +0000</pubDate>
+      <title>🏀 バスケ (바스케) · 농구</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-67</link>
+      <guid isPermaLink="false">jpplay:v5:37:67:バスケ</guid>
+      <description>バスケ / 바스케 / 농구</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:15 +0000</pubDate>
     </item>
     <item>
-      <title>🌼 タンポポ (탐포포) · 민들레</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-118</link>
-      <guid isPermaLink="false">jpplay:v5:36:118:タンポポ</guid>
-      <description>タンポポ / 탐포포 / 민들레</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>🏖️ ビーチ (비-치) · 해변</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-119</link>
-      <guid isPermaLink="false">jpplay:v5:36:119:ビーチ</guid>
-      <description>ビーチ / 비-치 / 해변</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>🔵 あお (아오) · 파랑</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-121</link>
-      <guid isPermaLink="false">jpplay:v5:36:121:あお</guid>
-      <description>あお / 아오 / 파랑</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>👶 あかちゃん (아카창) · 아기</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-122</link>
-      <guid isPermaLink="false">jpplay:v5:36:122:あかちゃん</guid>
-      <description>あかちゃん / 아카창 / 아기</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>👮 こうばん (코-방) · 파출소</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-124</link>
-      <guid isPermaLink="false">jpplay:v5:36:124:こうばん</guid>
-      <description>こうばん / 코-방 / 파출소</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚽ サッカー (삿카-) · 축구</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-125</link>
-      <guid isPermaLink="false">jpplay:v5:36:125:サッカー</guid>
-      <description>サッカー / 삿카- / 축구</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>🚚 トラック (토랏쿠) · 트럭</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-127</link>
-      <guid isPermaLink="false">jpplay:v5:36:127:トラック</guid>
-      <description>トラック / 토랏쿠 / 트럭</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:35 +0000</pubDate>
+      <title>👕 シャツ (샤츠) · 셔츠</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-68</link>
+      <guid isPermaLink="false">jpplay:v5:37:68:シャツ</guid>
+      <description>シャツ / 샤츠 / 셔츠</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:14 +0000</pubDate>
     </item>
     <item>
       <title>🥅 ゴールキーパー (고-루키-파-) · 골키퍼</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-128</link>
-      <guid isPermaLink="false">jpplay:v5:36:128:ゴールキーパー</guid>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-70</link>
+      <guid isPermaLink="false">jpplay:v5:37:70:ゴールキーパー</guid>
       <description>ゴールキーパー / 고-루키-파- / 골키퍼</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:34 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 22:16:13 +0000</pubDate>
     </item>
     <item>
-      <title>💑 カップル (캇푸루) · 커플</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-130</link>
-      <guid isPermaLink="false">jpplay:v5:36:130:カップル</guid>
-      <description>カップル / 캇푸루 / 커플</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:33 +0000</pubDate>
+      <title>🏆 かち (카치) · 승리</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-71</link>
+      <guid isPermaLink="false">jpplay:v5:37:71:かち</guid>
+      <description>かち / 카치 / 승리</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:12 +0000</pubDate>
     </item>
     <item>
-      <title>🛝 すべりだい (스베리다이) · 미끄럼틀</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-131</link>
-      <guid isPermaLink="false">jpplay:v5:36:131:すべりだい</guid>
-      <description>すべりだい / 스베리다이 / 미끄럼틀</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:32 +0000</pubDate>
+      <title>🤸 たいそう (타이소-) · 체조</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-73</link>
+      <guid isPermaLink="false">jpplay:v5:37:73:たいそう</guid>
+      <description>たいそう / 타이소- / 체조</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:11 +0000</pubDate>
     </item>
     <item>
-      <title>🏨 ホテル (호테루) · 호텔</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-133</link>
-      <guid isPermaLink="false">jpplay:v5:36:133:ホテル</guid>
-      <description>ホテル / 호테루 / 호텔</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:31 +0000</pubDate>
+      <title>🏠 うち (우치) · 집</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-74</link>
+      <guid isPermaLink="false">jpplay:v5:37:74:うち</guid>
+      <description>うち / 우치 / 집</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:10 +0000</pubDate>
     </item>
     <item>
-      <title>🃏 トランプ (토람푸) · 트럼프 카드</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-134</link>
-      <guid isPermaLink="false">jpplay:v5:36:134:トランプ</guid>
-      <description>トランプ / 토람푸 / 트럼프 카드</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:30 +0000</pubDate>
+      <title>🥭 マンゴー (망고-) · 망고</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-76</link>
+      <guid isPermaLink="false">jpplay:v5:37:76:マンゴー</guid>
+      <description>マンゴー / 망고- / 망고</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:09 +0000</pubDate>
     </item>
     <item>
-      <title>📚 としょかん (토쇼칸) · 도서관</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-136</link>
-      <guid isPermaLink="false">jpplay:v5:36:136:としょかん</guid>
-      <description>としょかん / 토쇼칸 / 도서관</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:29 +0000</pubDate>
+      <title>🏬 デパート (데파-토) · 백화점</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-77</link>
+      <guid isPermaLink="false">jpplay:v5:37:77:デパート</guid>
+      <description>デパート / 데파-토 / 백화점</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:08 +0000</pubDate>
     </item>
     <item>
-      <title>🐾 ペット (펫토) · 반려동물</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-137</link>
-      <guid isPermaLink="false">jpplay:v5:36:137:ペット</guid>
-      <description>ペット / 펫토 / 반려동물</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:28 +0000</pubDate>
+      <title>🌱 くさ (쿠사) · 풀</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-79</link>
+      <guid isPermaLink="false">jpplay:v5:37:79:くさ</guid>
+      <description>くさ / 쿠사 / 풀</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:07 +0000</pubDate>
     </item>
     <item>
-      <title>🏥 びょういん (뵤-인) · 병원</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-139</link>
-      <guid isPermaLink="false">jpplay:v5:36:139:びょういん</guid>
-      <description>びょういん / 뵤-인 / 병원</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:27 +0000</pubDate>
+      <title>👜 かばん (카방) · 가방</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-80</link>
+      <guid isPermaLink="false">jpplay:v5:37:80:かばん</guid>
+      <description>かばん / 카방 / 가방</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:06 +0000</pubDate>
     </item>
     <item>
-      <title>🏠 となり (토나리) · 옆</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-140</link>
-      <guid isPermaLink="false">jpplay:v5:36:140:となり</guid>
-      <description>となり / 토나리 / 옆</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:26 +0000</pubDate>
+      <title>🙂 あたま (아타마) · 머리</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-82</link>
+      <guid isPermaLink="false">jpplay:v5:37:82:あたま</guid>
+      <description>あたま / 아타마 / 머리</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:05 +0000</pubDate>
     </item>
     <item>
-      <title>🍕 ピザ (피자) · 피자</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-142</link>
-      <guid isPermaLink="false">jpplay:v5:36:142:ピザ</guid>
-      <description>ピザ / 피자 / 피자</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:25 +0000</pubDate>
+      <title>🍫 チョコレート (초코레-토) · 초콜릿</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-83</link>
+      <guid isPermaLink="false">jpplay:v5:37:83:チョコレート</guid>
+      <description>チョコレート / 초코레-토 / 초콜릿</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>🏪 コンビニ (콤비니) · 편의점</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-85</link>
+      <guid isPermaLink="false">jpplay:v5:37:85:コンビニ</guid>
+      <description>コンビニ / 콤비니 / 편의점</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>🛍️ ショッピングモール (숏핑구모-루) · 쇼핑몰</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-86</link>
+      <guid isPermaLink="false">jpplay:v5:37:86:ショッピングモール</guid>
+      <description>ショッピングモール / 숏핑구모-루 / 쇼핑몰</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>🛋️ クッション (쿳숀) · 쿠션</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-88</link>
+      <guid isPermaLink="false">jpplay:v5:37:88:クッション</guid>
+      <description>クッション / 쿳숀 / 쿠션</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>💪 うで (우데) · 팔</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-89</link>
+      <guid isPermaLink="false">jpplay:v5:37:89:うで</guid>
+      <description>うで / 우데 / 팔</description>
+      <pubDate>Sun, 13 Dec 2026 22:16:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>🌳 きのえだ (키노에다) · 나뭇가지</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-91</link>
+      <guid isPermaLink="false">jpplay:v5:37:91:きのえだ</guid>
+      <description>きのえだ / 키노에다 / 나뭇가지</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>⚽ サッカー (삿카-) · 축구</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-92</link>
+      <guid isPermaLink="false">jpplay:v5:37:92:サッカー</guid>
+      <description>サッカー / 삿카- / 축구</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>🧍 たつ (타츠) · 서다</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-94</link>
+      <guid isPermaLink="false">jpplay:v5:37:94:たつ</guid>
+      <description>たつ / 타츠 / 서다</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>⭐ ほし (호시) · 별</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-95</link>
+      <guid isPermaLink="false">jpplay:v5:37:95:ほし</guid>
+      <description>ほし / 호시 / 별</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>🍬 マカロン (마카롱) · 마카롱</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-97</link>
+      <guid isPermaLink="false">jpplay:v5:37:97:マカロン</guid>
+      <description>マカロン / 마카롱 / 마카롱</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>🧘 ヨガ (요가) · 요가</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-98</link>
+      <guid isPermaLink="false">jpplay:v5:37:98:ヨガ</guid>
+      <description>ヨガ / 요가 / 요가</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>🏃 うんどう (운도-) · 운동</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-100</link>
+      <guid isPermaLink="false">jpplay:v5:37:100:うんどう</guid>
+      <description>うんどう / 운도- / 운동</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>🌾 こむぎこ (코무기코) · 밀가루</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-101</link>
+      <guid isPermaLink="false">jpplay:v5:37:101:こむぎこ</guid>
+      <description>こむぎこ / 코무기코 / 밀가루</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>☀️ はれ (하레) · 맑음</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-103</link>
+      <guid isPermaLink="false">jpplay:v5:37:103:はれ</guid>
+      <description>はれ / 하레 / 맑음</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>🚤 ボート (보-토) · 보트</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-104</link>
+      <guid isPermaLink="false">jpplay:v5:37:104:ボート</guid>
+      <description>ボート / 보-토 / 보트</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>🐟 すいぞくかん (스이조쿠칸) · 수족관</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-106</link>
+      <guid isPermaLink="false">jpplay:v5:37:106:すいぞくかん</guid>
+      <description>すいぞくかん / 스이조쿠칸 / 수족관</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>🦉 フクロウ (후쿠로-) · 부엉이</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-107</link>
+      <guid isPermaLink="false">jpplay:v5:37:107:フクロウ</guid>
+      <description>フクロウ / 후쿠로- / 부엉이</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>✂️ はさみ (하사미) · 가위</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-109</link>
+      <guid isPermaLink="false">jpplay:v5:37:109:はさみ</guid>
+      <description>はさみ / 하사미 / 가위</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>💪 げんき (겡키) · 활기차다</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-110</link>
+      <guid isPermaLink="false">jpplay:v5:37:110:げんき</guid>
+      <description>げんき / 겡키 / 활기차다</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:46 +0000</pubDate>
     </item>
     <item>
       <title>🏖️ うみべ (우미베) · 바닷가</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-143</link>
-      <guid isPermaLink="false">jpplay:v5:36:143:うみべ</guid>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-112</link>
+      <guid isPermaLink="false">jpplay:v5:37:112:うみべ</guid>
       <description>うみべ / 우미베 / 바닷가</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:24 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 22:15:45 +0000</pubDate>
     </item>
     <item>
-      <title>🛒 スーパー (스-파-) · 슈퍼마켓</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-145</link>
-      <guid isPermaLink="false">jpplay:v5:36:145:スーパー</guid>
-      <description>スーパー / 스-파- / 슈퍼마켓</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:23 +0000</pubDate>
+      <title>🌸 はな (하나) · 꽃</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-113</link>
+      <guid isPermaLink="false">jpplay:v5:37:113:はな</guid>
+      <description>はな / 하나 / 꽃</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:44 +0000</pubDate>
     </item>
     <item>
-      <title>📄 プリント (푸린토) · 학습지</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-146</link>
-      <guid isPermaLink="false">jpplay:v5:36:146:プリント</guid>
-      <description>プリント / 푸린토 / 학습지</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:22 +0000</pubDate>
+      <title>🍀 クローバー (쿠로-바-) · 클로버</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-115</link>
+      <guid isPermaLink="false">jpplay:v5:37:115:クローバー</guid>
+      <description>クローバー / 쿠로-바- / 클로버</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:43 +0000</pubDate>
     </item>
     <item>
       <title>🐦 すずめ (스즈메) · 참새</title>
-      <link>https://jeryoma.github.io/jp-kana-ticker/#item-148</link>
-      <guid isPermaLink="false">jpplay:v5:36:148:すずめ</guid>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-116</link>
+      <guid isPermaLink="false">jpplay:v5:37:116:すずめ</guid>
       <description>すずめ / 스즈메 / 참새</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:21 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 22:15:42 +0000</pubDate>
     </item>
     <item>
-      <title>👦 おとうと (오토-토) · 남동생</title>
+      <title>🪑 つくえ (츠쿠에) · 책상</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-118</link>
+      <guid isPermaLink="false">jpplay:v5:37:118:つくえ</guid>
+      <description>つくえ / 츠쿠에 / 책상</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>🚶 あるく (아루쿠) · 걷다</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-119</link>
+      <guid isPermaLink="false">jpplay:v5:37:119:あるく</guid>
+      <description>あるく / 아루쿠 / 걷다</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>🏃 マラソン (마라손) · 마라톤</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-121</link>
+      <guid isPermaLink="false">jpplay:v5:37:121:マラソン</guid>
+      <description>マラソン / 마라손 / 마라톤</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>🍯 シロップ (시롯푸) · 시럽</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-122</link>
+      <guid isPermaLink="false">jpplay:v5:37:122:シロップ</guid>
+      <description>シロップ / 시롯푸 / 시럽</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>🎾 テニス (테니스) · 테니스</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-124</link>
+      <guid isPermaLink="false">jpplay:v5:37:124:テニス</guid>
+      <description>テニス / 테니스 / 테니스</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>🔊 おと (오토) · 소리</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-125</link>
+      <guid isPermaLink="false">jpplay:v5:37:125:おと</guid>
+      <description>おと / 오토 / 소리</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>🟫 こげちゃいろ (코게차이로) · 진한 갈색</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-127</link>
+      <guid isPermaLink="false">jpplay:v5:37:127:こげちゃいろ</guid>
+      <description>こげちゃいろ / 코게차이로 / 진한 갈색</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>🍡 もち (모치) · 떡</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-128</link>
+      <guid isPermaLink="false">jpplay:v5:37:128:もち</guid>
+      <description>もち / 모치 / 떡</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>🧘 きゅうけい (큐-케-) · 휴식</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-130</link>
+      <guid isPermaLink="false">jpplay:v5:37:130:きゅうけい</guid>
+      <description>きゅうけい / 큐-케- / 휴식</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>🌷 チューリップ (추-릿푸) · 튤립</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-131</link>
+      <guid isPermaLink="false">jpplay:v5:37:131:チューリップ</guid>
+      <description>チューリップ / 추-릿푸 / 튤립</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>🎻 バイオリン (바이오린) · 바이올린</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-133</link>
+      <guid isPermaLink="false">jpplay:v5:37:133:バイオリン</guid>
+      <description>バイオリン / 바이오린 / 바이올린</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>⚽ ボール (보-루) · 공</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-134</link>
+      <guid isPermaLink="false">jpplay:v5:37:134:ボール</guid>
+      <description>ボール / 보-루 / 공</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>🥇 ゴールド (고-루도) · 금색</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-136</link>
+      <guid isPermaLink="false">jpplay:v5:37:136:ゴールド</guid>
+      <description>ゴールド / 고-루도 / 금색</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>🐼 パンダ (판다) · 판다</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-137</link>
+      <guid isPermaLink="false">jpplay:v5:37:137:パンダ</guid>
+      <description>パンダ / 판다 / 판다</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>🏅 せんしゅ (센슈) · 선수</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-139</link>
+      <guid isPermaLink="false">jpplay:v5:37:139:せんしゅ</guid>
+      <description>せんしゅ / 센슈 / 선수</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>🏖️ ビーチ (비-치) · 해변</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-140</link>
+      <guid isPermaLink="false">jpplay:v5:37:140:ビーチ</guid>
+      <description>ビーチ / 비-치 / 해변</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>🦶 あし (아시) · 발</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-142</link>
+      <guid isPermaLink="false">jpplay:v5:37:142:あし</guid>
+      <description>あし / 아시 / 발</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>💪 きんにく (킹니쿠) · 근육</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-143</link>
+      <guid isPermaLink="false">jpplay:v5:37:143:きんにく</guid>
+      <description>きんにく / 킹니쿠 / 근육</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>🍡 だんご (당고) · 경단</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-145</link>
+      <guid isPermaLink="false">jpplay:v5:37:145:だんご</guid>
+      <description>だんご / 당고 / 경단</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>🏸 バドミントン (바도민톤) · 배드민턴</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-146</link>
+      <guid isPermaLink="false">jpplay:v5:37:146:バドミントン</guid>
+      <description>バドミントン / 바도민톤 / 배드민턴</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>🥅 ゴール (고-루) · 골</title>
+      <link>https://jeryoma.github.io/jp-kana-ticker/#item-148</link>
+      <guid isPermaLink="false">jpplay:v5:37:148:ゴール</guid>
+      <description>ゴール / 고-루 / 골</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>🍽️ レストラン (레스토랑) · 레스토랑</title>
       <link>https://jeryoma.github.io/jp-kana-ticker/#item-149</link>
-      <guid isPermaLink="false">jpplay:v5:36:149:おとうと</guid>
-      <description>おとうと / 오토-토 / 남동생</description>
-      <pubDate>Thu, 10 Dec 2026 22:15:20 +0000</pubDate>
+      <guid isPermaLink="false">jpplay:v5:37:149:レストラン</guid>
+      <description>レストラン / 레스토랑 / 레스토랑</description>
+      <pubDate>Sun, 13 Dec 2026 22:15:20 +0000</pubDate>
     </item>
   </channel>
 </rss>
